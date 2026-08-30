@@ -1,0 +1,112 @@
+{
+  "watchzones": [
+    {
+      "id": "wz-001",
+      "name": "South Broward Commercial & Municipal Corridor",
+      "description": "Monitors Pembroke Pines, Miramar, Hollywood, and Fort Lauderdale for bids >$100k and severe weather.",
+      "geometry_type": "circle",
+      "center": [
+        -80.24,
+        26.03
+      ],
+      "radius_miles": 15.0,
+      "polygon_coordinates": null,
+      "trigger_rules": {
+        "min_contract_value": 100000.0,
+        "track_solicitations": true,
+        "track_weather_hazards": true,
+        "track_road_closures": true,
+        "track_permits": true,
+        "category_filters": [
+          "Roofing",
+          "HVAC / Mechanical",
+          "Civil & Roadwork",
+          "Electrical"
+        ]
+      },
+      "created_at": "2026-08-25T10:00:00Z",
+      "active": true,
+      "total_alerts": 4
+    },
+    {
+      "id": "wz-002",
+      "name": "Miami Coastal & Port Resiliency Zone",
+      "description": "Monitors Brickell, Downtown Miami, PortMiami, and Miami Beach for tidal flooding and municipal tenders.",
+      "geometry_type": "circle",
+      "center": [
+        -80.18,
+        25.77
+      ],
+      "radius_miles": 8.0,
+      "polygon_coordinates": null,
+      "trigger_rules": {
+        "min_contract_value": 250000.0,
+        "track_solicitations": true,
+        "track_weather_hazards": true,
+        "track_road_closures": true,
+        "track_permits": true,
+        "category_filters": [
+          "Water & Wastewater",
+          "Roofing",
+          "Civil & Roadwork"
+        ]
+      },
+      "created_at": "2026-08-28T14:20:00Z",
+      "active": true,
+      "total_alerts": 3
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alt-101",
+      "watch_zone_id": "wz-001",
+      "watch_zone_name": "South Broward Commercial & Municipal Corridor",
+      "title": "New Solicitation Match: Pembroke Pines City Center HVAC & Roof ($485,000)",
+      "category": "Procurement",
+      "severity": "High",
+      "timestamp": "2026-08-30T14:15:00Z",
+      "coordinates": [
+        -80.3015,
+        26.0078
+      ],
+      "details": "Matches trade 'Roofing' and exceeds threshold $100k. Proposal deadline in 19 days.",
+      "entity_id": "cnt-001",
+      "entity_type": "contract",
+      "dismissed": false
+    },
+    {
+      "id": "alt-102",
+      "watch_zone_id": "wz-001",
+      "watch_zone_name": "South Broward Commercial & Municipal Corridor",
+      "title": "Severe Weather Warning: Cat 1 Hurricane Cone entering Broward offshore waters",
+      "category": "Weather",
+      "severity": "High",
+      "timestamp": "2026-08-30T15:00:00Z",
+      "coordinates": [
+        -80.24,
+        26.03
+      ],
+      "details": "Job #101 (Pembroke Lakes Mall) has exposed roof deck under high weather risk.",
+      "entity_id": "wx-nhc-001",
+      "entity_type": "weather",
+      "dismissed": false
+    },
+    {
+      "id": "alt-103",
+      "watch_zone_id": "wz-002",
+      "watch_zone_name": "Miami Coastal & Port Resiliency Zone",
+      "title": "Traffic & Access Warning: Biscayne Blvd High Water Closure",
+      "category": "Traffic",
+      "severity": "Medium",
+      "timestamp": "2026-08-30T15:10:00Z",
+      "coordinates": [
+        -80.1895,
+        25.7905
+      ],
+      "details": "Right 2 lanes impassable on US-1 due to King Tide surge. Expect 25+ min delays for Brickell deliveries.",
+      "entity_id": "trf-002",
+      "entity_type": "traffic",
+      "dismissed": false
+    }
+  ]
+}

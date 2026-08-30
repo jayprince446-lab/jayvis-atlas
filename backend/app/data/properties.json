@@ -1,0 +1,195 @@
+[
+  {
+    "id": "prop-001",
+    "parcel_id": "01-4138-006-1230",
+    "address": "1200 Brickell Ave, Miami, FL 33131",
+    "city": "Miami",
+    "county": "Miami-Dade",
+    "owner_name": "BRICKELL FINANCIAL PLAZA HOLDINGS LLC",
+    "owner_mailing_address": "PO BOX 44102, MIAMI FL 33101",
+    "assessed_value": 48200000.0,
+    "market_value": 52800000.0,
+    "building_sqft": 245000,
+    "lot_sqft": 42000,
+    "year_built": 1982,
+    "zoning": "T6-48b-O",
+    "zoning_description": "High-Density Urban Core Commercial / Office Tower",
+    "fema_flood_zone": "AE (Elev 9.0 ft NAVD88)",
+    "elevation_ft": 6.8,
+    "permits": [
+      {
+        "permit_number": "2025-BLD-09941",
+        "issue_date": "2025-11-14",
+        "type": "Commercial Alteration",
+        "status": "Active",
+        "contractor_name": "Coastal Built Construction Inc",
+        "job_cost": 420000.0,
+        "description": "Interior buildout 14th floor corporate suites & fire damper upgrades"
+      },
+      {
+        "permit_number": "2024-ROOF-04122",
+        "issue_date": "2024-04-19",
+        "type": "Roof Replacement",
+        "status": "Finaled",
+        "contractor_name": "Apex Commercial Roofing Solutions",
+        "job_cost": 310000.0,
+        "description": "TPO 80-mil full adhered system over lightweight concrete"
+      }
+    ],
+    "violations": [
+      {
+        "case_number": "CV-2025-0182",
+        "date_opened": "2025-08-10",
+        "violation_type": "Chiller acoustic enclosure noise threshold exceedance",
+        "status": "Resolved",
+        "fine_amount": 0.0
+      }
+    ],
+    "coordinates": [
+      -80.1917,
+      25.7617
+    ],
+    "public_imagery_url": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80",
+    "evidence": {
+      "source_name": "Miami-Dade County Property Appraiser (PAIS)",
+      "source_agency": "Miami-Dade County Property Appraiser",
+      "source_url": "https://www.miamidade.gov/pa",
+      "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+      "confidence_score": 1.0,
+      "data_mode": "MODELED",
+      "freshness_seconds": 300
+    }
+  },
+  {
+    "id": "prop-002",
+    "parcel_id": "5140-12-04-0010",
+    "address": "10300 Pines Blvd, Pembroke Pines, FL 33026",
+    "city": "Pembroke Pines",
+    "county": "Broward",
+    "owner_name": "CITY OF PEMBROKE PINES",
+    "owner_mailing_address": "10100 PINES BLVD, PEMBROKE PINES FL 33026",
+    "assessed_value": 31400000.0,
+    "market_value": 31400000.0,
+    "building_sqft": 182000,
+    "lot_sqft": 392040,
+    "year_built": 1999,
+    "zoning": "CF (Community Facilities)",
+    "zoning_description": "Municipal Government Complex & Arts Center",
+    "fema_flood_zone": "AH (Elev 7.0 ft NAVD88)",
+    "elevation_ft": 8.4,
+    "permits": [
+      {
+        "permit_number": "PP-2026-ENG-012",
+        "issue_date": "2026-03-01",
+        "type": "HVAC Changeout",
+        "status": "Pending Inspection",
+        "contractor_name": "Jayvis Premier Mechanical",
+        "job_cost": 215000.0,
+        "description": "Roof-top package unit replacement Phase 1"
+      }
+    ],
+    "violations": [],
+    "coordinates": [
+      -80.3015,
+      26.0078
+    ],
+    "public_imagery_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+    "evidence": {
+      "source_name": "Broward County Property Appraiser (BCPA)",
+      "source_agency": "Broward County Property Appraiser",
+      "source_url": "https://bcpa.net",
+      "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+      "confidence_score": 1.0,
+      "data_mode": "MODELED",
+      "freshness_seconds": 300
+    }
+  },
+  {
+    "id": "prop-003",
+    "parcel_id": "5042-03-18-0050",
+    "address": "401 E Las Olas Blvd, Fort Lauderdale, FL 33301",
+    "city": "Fort Lauderdale",
+    "county": "Broward",
+    "owner_name": "LAS OLAS CENTRE TOWER LP",
+    "owner_mailing_address": "100 PARK AVE FL 22, NEW YORK NY 10017",
+    "assessed_value": 74500000.0,
+    "market_value": 81200000.0,
+    "building_sqft": 310000,
+    "lot_sqft": 48000,
+    "year_built": 1991,
+    "zoning": "RAC-CC",
+    "zoning_description": "Regional Activity Center - City Center Core",
+    "fema_flood_zone": "AE (Elev 8.0 ft NAVD88)",
+    "elevation_ft": 5.9,
+    "permits": [
+      {
+        "permit_number": "FTL-2025-ELEC-440",
+        "issue_date": "2025-09-22",
+        "type": "Electrical Service",
+        "status": "Finaled",
+        "contractor_name": "Tri-County Power Systems",
+        "job_cost": 185000.0,
+        "description": "Emergency Generator 1200kW feeder rerouting above base flood elevation"
+      }
+    ],
+    "violations": [],
+    "coordinates": [
+      -80.1384,
+      26.1194
+    ],
+    "public_imagery_url": "https://images.unsplash.com/photo-1541888946425-d0fbb18086f6?auto=format&fit=crop&w=800&q=80",
+    "evidence": {
+      "source_name": "Broward County Property Appraiser (BCPA)",
+      "source_agency": "Broward County Property Appraiser",
+      "source_url": "https://bcpa.net",
+      "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+      "confidence_score": 1.0,
+      "data_mode": "MODELED",
+      "freshness_seconds": 300
+    }
+  },
+  {
+    "id": "prop-004",
+    "parcel_id": "74-43-43-15-01-002-0010",
+    "address": "301 Clematis St, West Palm Beach, FL 33401",
+    "city": "West Palm Beach",
+    "county": "Palm Beach",
+    "owner_name": "CLEMATIS COMMERCIAL RE PARTNERS",
+    "owner_mailing_address": "301 CLEMATIS ST STE 300, WEST PALM BEACH FL 33401",
+    "assessed_value": 18900000.0,
+    "market_value": 21500000.0,
+    "building_sqft": 78000,
+    "lot_sqft": 19500,
+    "year_built": 1926,
+    "zoning": "CBD",
+    "zoning_description": "Central Business District Historic Mixed Use",
+    "fema_flood_zone": "X (Unshaded - Minimal Risk)",
+    "elevation_ft": 14.2,
+    "permits": [
+      {
+        "permit_number": "WPB-2025-STR-019",
+        "issue_date": "2025-06-18",
+        "type": "Structural Alteration",
+        "status": "Active",
+        "contractor_name": "Palm Beach Historic Restorations",
+        "job_cost": 290000.0,
+        "description": "Masonry parapet reinforcement and hurricane tie anchor retrofits"
+      }
+    ],
+    "violations": [],
+    "coordinates": [
+      -80.0531,
+      26.7136
+    ],
+    "public_imagery_url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
+    "evidence": {
+      "source_name": "Palm Beach County Property Appraiser (PAPA)",
+      "source_agency": "Palm Beach County Property Appraiser",
+      "source_url": "https://pbcpao.gov",
+      "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+      "confidence_score": 1.0,
+      "data_mode": "MODELED",
+      "freshness_seconds": 300
+    }
+  }
+]

@@ -1,0 +1,165 @@
+{
+  "jobs": [
+    {
+      "id": "job-101",
+      "project_name": "Pembroke Lakes Mall Chiller & Roof Retrofit",
+      "client_name": "Brookfield Properties",
+      "trade": "Roofing & Mechanical",
+      "address": "11401 Pines Blvd, Pembroke Pines, FL 33026",
+      "city": "Pembroke Pines",
+      "coordinates": [
+        -80.3065,
+        26.0065
+      ],
+      "status": "Active Work",
+      "contract_value": 380000.0,
+      "start_date": "2026-08-10",
+      "target_completion": "2026-09-25",
+      "assigned_crew_id": "crew-alpha",
+      "assigned_crew_name": "Alpha Storm Response Crew (6 Techs)",
+      "equipment_on_site": [
+        "60-Ton Hydraulic Mobile Crane",
+        "Tear-off Vacuum Rig",
+        "CAT 259D Skidsteer"
+      ],
+      "weather_risk_level": "High",
+      "weather_impact_summary": "Active roofing tear-off exposed to potential heavy rain bands from approaching tropical system tomorrow afternoon. Tie-down & temporary dry-in mandated by 17:00 today.",
+      "project_photos": [
+        "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80"
+      ],
+      "evidence": {
+        "source_name": "Jayvis Operations ERP & Procore Sync",
+        "source_agency": "Contractor Internal Dispatch",
+        "source_url": null,
+        "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+        "confidence_score": 1.0,
+        "data_mode": "MODELED",
+        "freshness_seconds": 15
+      }
+    },
+    {
+      "id": "job-102",
+      "project_name": "Las Olas Financial Tower Switchgear Relocation",
+      "client_name": "Las Olas Holdings LP",
+      "trade": "Electrical",
+      "address": "401 E Las Olas Blvd, Fort Lauderdale, FL 33301",
+      "city": "Fort Lauderdale",
+      "coordinates": [
+        -80.1384,
+        26.1194
+      ],
+      "status": "Inspection Scheduled",
+      "contract_value": 210000.0,
+      "start_date": "2026-08-01",
+      "target_completion": "2026-09-05",
+      "assigned_crew_id": "crew-bravo",
+      "assigned_crew_name": "Bravo Electrical High-Voltage (4 Techs)",
+      "equipment_on_site": [
+        "Cable Puller 10k lbs",
+        "Fluke High-Voltage Analyzer",
+        "Service Van #14"
+      ],
+      "weather_risk_level": "Moderate",
+      "weather_impact_summary": "Indoor mezzanine electrical room; primary risk is access road flooding on Las Olas Blvd during king tide peak.",
+      "project_photos": [
+        "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80"
+      ],
+      "evidence": {
+        "source_name": "Jayvis Operations ERP & Procore Sync",
+        "source_agency": "Contractor Internal Dispatch",
+        "source_url": null,
+        "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+        "confidence_score": 1.0,
+        "data_mode": "MODELED",
+        "freshness_seconds": 15
+      }
+    },
+    {
+      "id": "job-103",
+      "project_name": "Brickell Key Seawall Grouting & Coping Repair",
+      "client_name": "Brickell Key Master Association",
+      "trade": "Marine & Civil",
+      "address": "800 Claughton Island Dr, Miami, FL 33131",
+      "city": "Miami",
+      "coordinates": [
+        -80.1845,
+        25.7682
+      ],
+      "status": "Weather Hold",
+      "contract_value": 540000.0,
+      "start_date": "2026-07-20",
+      "target_completion": "2026-09-30",
+      "assigned_crew_id": "crew-charlie",
+      "assigned_crew_name": "Charlie Marine Works (5 Techs)",
+      "equipment_on_site": [
+        "Work Barge #3",
+        "Concrete Pump Rig",
+        "Diving Compressor Station"
+      ],
+      "weather_risk_level": "Critical",
+      "weather_impact_summary": "Marine barge operations suspended due to rough chop (>4ft wave action) and high King Tide submersion of seawall cap.",
+      "project_photos": [
+        "https://images.unsplash.com/photo-1541888946425-d0fbb18086f6?auto=format&fit=crop&w=800&q=80"
+      ],
+      "evidence": {
+        "source_name": "Jayvis Operations ERP & Procore Sync",
+        "source_agency": "Contractor Internal Dispatch",
+        "source_url": null,
+        "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+        "confidence_score": 1.0,
+        "data_mode": "MODELED",
+        "freshness_seconds": 15
+      }
+    }
+  ],
+  "crews": [
+    {
+      "id": "crew-alpha",
+      "crew_name": "Alpha Storm Response Crew",
+      "lead_name": "Marcus Vance",
+      "phone": "(954) 555-0192",
+      "trade": "Commercial Roofing",
+      "headcount": 6,
+      "current_location": [
+        -80.3065,
+        26.0065
+      ],
+      "status": "On Site",
+      "assigned_job_id": "job-101",
+      "vehicle_info": "Ford F-550 Super Duty (Truck #12) + Equipment Trailer",
+      "eta_minutes": 0
+    },
+    {
+      "id": "crew-bravo",
+      "crew_name": "Bravo Electrical High-Voltage",
+      "lead_name": "David Morales",
+      "phone": "(305) 555-0834",
+      "trade": "Electrical / MEP",
+      "headcount": 4,
+      "current_location": [
+        -80.1384,
+        26.1194
+      ],
+      "status": "On Site",
+      "assigned_job_id": "job-102",
+      "vehicle_info": "Chevy Silverado 3500 HD (Truck #07)",
+      "eta_minutes": 0
+    },
+    {
+      "id": "crew-charlie",
+      "crew_name": "Charlie Marine Works",
+      "lead_name": "Rodrigo Silva",
+      "phone": "(305) 555-7712",
+      "trade": "Marine & Civil",
+      "headcount": 5,
+      "current_location": [
+        -80.18,
+        25.76
+      ],
+      "status": "Staged / Available",
+      "assigned_job_id": "job-103",
+      "vehicle_info": "Freightliner M2 Flatbed (Truck #21)",
+      "eta_minutes": 15
+    }
+  ]
+}
