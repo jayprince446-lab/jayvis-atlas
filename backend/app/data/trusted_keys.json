@@ -1,0 +1,9 @@
+{
+  "_comment": "Dev-only Ed25519 trust store for .atp package verification. Public keys only. The dev private key was discarded at generation time; tests must generate ephemeral keypairs. 'revoked-demo-key' seeds the revoked list format.",
+  "keys": {
+    "dev-local": "9mINGNqJyVvXFBNa5k13ESrQC8JirOe1di35B37oIvs="
+  },
+  "revoked": [
+    "revoked-demo-key"
+  ]
+}
