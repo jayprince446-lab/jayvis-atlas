@@ -1,0 +1,8 @@
+fastapi>=0.116
+uvicorn
+pydantic>=2
+shapely>=2
+httpx
+pytest
+jsonschema>=4
+h3>=4.5
