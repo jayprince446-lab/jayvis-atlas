@@ -6,3 +6,4 @@ httpx
 pytest
 jsonschema>=4
 h3>=4.5
+cryptography>=44

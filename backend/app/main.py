@@ -1,3 +1,5 @@
+import os
+
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from typing import Optional, List, Dict, Any
@@ -13,10 +15,27 @@ from app.services.ai_analyst import ai_analyst
 from app.services.report_generator import generate_contract_site_brief, generate_property_dossier
 from app.services.geospatial_service import haversine_distance_miles, polygons_intersect, h3_index_of, h3_cells_for_zone
 from app.services.health_service import check_dependencies
-from app.services.job_queue import job_queue
+from app.services.job_queue import job_queue as _inprocess_job_queue
+from app.services.job_queue import InProcessJobQueue
 from app.services.event_store import event_store
 from app.services.scoring_service import score_opportunity, rank_opportunities, SCORING_CONFIG_VERSION
 from app.services.prime_adapter import prime_adapter
+from app.services import package_signer
+
+# ── v1.3: queue backend selection ──
+# ATLAS_QUEUE_BACKEND=inprocess (default) | worker. Both implement the same
+# JobQueue protocol, so no route/caller changes are required. The worker
+# backend runs every job in a sandboxed child process (spawn context,
+# RLIMIT_CPU/RLIMIT_AS, hard kill on timeout).
+_QUEUE_BACKEND = os.environ.get("ATLAS_QUEUE_BACKEND", "inprocess").strip().lower()
+if _QUEUE_BACKEND == "worker":
+    from app.services.worker_queue import WorkerJobQueue
+    job_queue = WorkerJobQueue()
+elif _QUEUE_BACKEND == "inprocess":
+    job_queue = _inprocess_job_queue
+else:
+    raise RuntimeError(
+        f"ATLAS_QUEUE_BACKEND must be 'inprocess' or 'worker', got {_QUEUE_BACKEND!r}")
 
 app = FastAPI(
     title="Jayvis Atlas — South Florida Operations Intelligence API",
@@ -240,7 +259,39 @@ def zone_h3_cover(zone_id: str):
 @app.get("/api/prime/tools")
 def prime_discover():
     """Discovery: the tool manifest catalog Prime can call."""
-    return prime_adapter.catalog()
+    # v1.3: verified installed packages are merged in additively; signer trust
+    # is re-checked on every listing, so packages whose key was revoked (or
+    # removed from the trust store) are withheld. (Comment, not docstring, to
+    # keep the frozen OpenAPI description byte-identical.)
+    return prime_adapter.catalog() + package_signer.installed_catalog()
+
+# include_in_schema=False: keeps the frozen OpenAPI/typed-client contract
+# byte-identical (see check_contract_drift.sh) until the frontend types are
+# regenerated as a separate frontend task. The endpoint is fully functional.
+@app.post("/api/prime/packages", status_code=201, include_in_schema=False)
+def prime_install_package(req: Dict[str, Any]):
+    """Install a signed .atp tool package (v1.3 Ed25519 trust gate).
+
+    Body: {"blob": "<base64 tar.gz>", "key_id": "<optional signer key id>"}.
+    ANY rejection -> 400 + tool.package.rejected fabric event;
+    accept -> 201 + tool.package.installed fabric event and the manifest
+    appears in GET /api/prime/tools. Hot execution of package code is out of
+    scope for v1.3-alpha (Phase 3/WASM)."""
+    result = package_signer.install_package_b64(req.get("blob"), key_id=req.get("key_id"))
+    if not result["ok"]:
+        raise HTTPException(status_code=400, detail={
+            "reason": result["reason"],
+            "package_hash": result.get("package_hash"),
+            "signer_key_id": result.get("signer_key_id"),
+        })
+    return {
+        "status": "installed",
+        "package_hash": result["package_hash"],
+        "signer_key_id": result["signer_key_id"],
+        "tool_name": result["tool_name"],
+        "version": result["version"],
+        "manifest": result["manifest"],
+    }
 
 @app.post("/api/prime/execute")
 def prime_execute(req: Dict[str, Any]):
