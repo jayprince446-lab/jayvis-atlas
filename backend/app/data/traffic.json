@@ -1,0 +1,107 @@
+[
+  {
+    "id": "trf-001",
+    "type": "road_closure",
+    "highway": "I-95 Express NB",
+    "location_description": "I-95 Northbound at Exit 8 (NW 103rd St / State Rd 932)",
+    "city": "Miami",
+    "lanes_blocked": "Express Lanes Fully Closed",
+    "severity": "Critical",
+    "start_time": "2026-08-30T14:45:00Z",
+    "estimated_clear_time": "2026-08-30T18:30:00Z",
+    "coordinates": [
+      -80.2104,
+      25.8687
+    ],
+    "camera_nearby": {
+      "id": "cam-95-103",
+      "name": "I-95 @ NW 103rd St (Mile 8.4 NB)",
+      "highway": "I-95",
+      "coordinates": [
+        -80.2105,
+        25.8688
+      ],
+      "snapshot_url": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=600&q=80",
+      "direction": "NB"
+    },
+    "evidence": {
+      "source_name": "Florida 511 Traffic & FDOT District 6",
+      "source_agency": "Florida Department of Transportation",
+      "source_url": "https://fl511.com",
+      "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+      "confidence_score": 0.99,
+      "data_mode": "MODELED",
+      "freshness_seconds": 30
+    }
+  },
+  {
+    "id": "trf-002",
+    "type": "high_water",
+    "highway": "US-1 (Biscayne Blvd)",
+    "location_description": "Biscayne Blvd between NE 14th St and NE 18th St",
+    "city": "Miami",
+    "lanes_blocked": "Right 2 Lanes Impassable due to King Tide Surge",
+    "severity": "Major",
+    "start_time": "2026-08-30T15:10:00Z",
+    "estimated_clear_time": "2026-08-30T19:00:00Z",
+    "coordinates": [
+      -80.1895,
+      25.7905
+    ],
+    "camera_nearby": {
+      "id": "cam-bisc-15",
+      "name": "Biscayne Blvd @ NE 15th St",
+      "highway": "US-1",
+      "coordinates": [
+        -80.1896,
+        25.7906
+      ],
+      "snapshot_url": "https://images.unsplash.com/photo-1506521781263-d8422e82f27a?auto=format&fit=crop&w=600&q=80",
+      "direction": "NB"
+    },
+    "evidence": {
+      "source_name": "City of Miami Police & Traffic Ops",
+      "source_agency": "City of Miami",
+      "source_url": "https://fl511.com",
+      "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+      "confidence_score": 0.96,
+      "data_mode": "MODELED",
+      "freshness_seconds": 45
+    }
+  },
+  {
+    "id": "trf-003",
+    "type": "bridge_maintenance",
+    "highway": "SE 17th Street Causeway Bridge",
+    "location_description": "Intracoastal Waterway Bridge Opening / Hydraulic Check",
+    "city": "Fort Lauderdale",
+    "lanes_blocked": "Intermittent 15-min Holds",
+    "severity": "Moderate",
+    "start_time": "2026-08-30T15:30:00Z",
+    "estimated_clear_time": "2026-08-30T17:30:00Z",
+    "coordinates": [
+      -80.1205,
+      26.1008
+    ],
+    "camera_nearby": {
+      "id": "cam-17st-cswy",
+      "name": "17th St Causeway Bridge East Approach",
+      "highway": "FL-A1A / 17th St",
+      "coordinates": [
+        -80.1206,
+        26.1009
+      ],
+      "snapshot_url": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=600&q=80",
+      "direction": "EB"
+    },
+    "evidence": {
+      "source_name": "FDOT District 4 Broward Traffic Management",
+      "source_agency": "FDOT District 4",
+      "source_url": "https://fl511.com",
+      "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+      "confidence_score": 0.98,
+      "data_mode": "MODELED",
+      "freshness_seconds": 60
+    }
+  }
+]

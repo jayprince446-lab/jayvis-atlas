@@ -1,0 +1,160 @@
+[
+  {
+    "id": "wx-nhc-001",
+    "type": "hurricane_cone",
+    "name": "Tropical Cyclone 09L (Forecast Advisory #14)",
+    "severity": "Severe",
+    "wind_speed_mph": 75,
+    "gusts_mph": 95,
+    "pressure_mb": 988,
+    "movement_dir_speed": "WNW at 14 mph",
+    "advisory_headline": "Tropical Storm / Cat 1 Hurricane Threat for South Florida Straits & Coastal Counties",
+    "advisory_text": "System is forecast to track northwest across the Florida Straits with gale-force winds extending outward up to 110 miles. Peak storm surge potential 3-5 ft along Biscayne Bay and Broward coastline tomorrow afternoon.",
+    "center_coordinates": [
+      -79.4,
+      24.85
+    ],
+    "polygon_coordinates": [
+      [
+        -80.8,
+        24.3
+      ],
+      [
+        -80.4,
+        24.9
+      ],
+      [
+        -79.9,
+        25.5
+      ],
+      [
+        -79.7,
+        26.2
+      ],
+      [
+        -79.6,
+        26.9
+      ],
+      [
+        -80.1,
+        27.2
+      ],
+      [
+        -80.5,
+        26.8
+      ],
+      [
+        -80.7,
+        26.1
+      ],
+      [
+        -80.9,
+        25.3
+      ],
+      [
+        -81.1,
+        24.6
+      ],
+      [
+        -80.8,
+        24.3
+      ]
+    ],
+    "track_points": [
+      {
+        "time": "Today 18:00",
+        "lon": -79.4,
+        "lat": 24.85,
+        "cat": "TS",
+        "wind_mph": 65
+      },
+      {
+        "time": "Tomorrow 06:00",
+        "lon": -80.05,
+        "lat": 25.5,
+        "cat": "Cat 1",
+        "wind_mph": 75
+      },
+      {
+        "time": "Tomorrow 18:00",
+        "lon": -80.4,
+        "lat": 26.15,
+        "cat": "Cat 1",
+        "wind_mph": 80
+      },
+      {
+        "time": "+48 hrs",
+        "lon": -80.8,
+        "lat": 27.1,
+        "cat": "TS",
+        "wind_mph": 60
+      }
+    ],
+    "valid_until": "2026-08-31T20:00:00Z",
+    "evidence": {
+      "source_name": "NOAA / National Hurricane Center (NHC) Miami",
+      "source_agency": "National Oceanic and Atmospheric Administration",
+      "source_url": "https://www.nhc.noaa.gov",
+      "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+      "confidence_score": 0.94,
+      "data_mode": "MODELED",
+      "freshness_seconds": 60
+    }
+  },
+  {
+    "id": "wx-nws-flood-002",
+    "type": "flood_warning",
+    "name": "NWS Coastal Flood & High Water Advisory",
+    "severity": "Moderate",
+    "advisory_headline": "Coastal Flood Advisory for Coastal Miami-Dade and Coastal Broward until 10:00 PM",
+    "advisory_text": "King Tide cycle combined with onshore easterly swell will cause 1 to 2 feet of salt water inundation on low-lying roads and waterfront parcels during afternoon high tide (approx 4:30 PM).",
+    "polygon_coordinates": [
+      [
+        -80.12,
+        25.68
+      ],
+      [
+        -80.1,
+        25.85
+      ],
+      [
+        -80.08,
+        26.05
+      ],
+      [
+        -80.07,
+        26.3
+      ],
+      [
+        -80.13,
+        26.3
+      ],
+      [
+        -80.15,
+        26.05
+      ],
+      [
+        -80.18,
+        25.85
+      ],
+      [
+        -80.2,
+        25.68
+      ],
+      [
+        -80.12,
+        25.68
+      ]
+    ],
+    "valid_until": "2026-08-30T22:00:00Z",
+    "evidence": {
+      "source_name": "National Weather Service WFO Miami (MFL)",
+      "source_agency": "NOAA NWS",
+      "source_url": "https://weather.gov/mfl",
+      "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+      "confidence_score": 0.98,
+      "data_mode": "MODELED",
+      "freshness_seconds": 90
+    }
+  }
+]

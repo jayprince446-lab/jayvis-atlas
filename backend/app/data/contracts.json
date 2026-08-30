@@ -1,0 +1,258 @@
+[
+  {
+    "id": "cnt-001",
+    "title": "Pembroke Pines City Center HVAC & Roof Restoration Phase II",
+    "solicitation_number": "RFP-2026-PP-084",
+    "agency": "City of Pembroke Pines",
+    "jurisdiction": "City of Pembroke Pines (Broward)",
+    "category": "Roofing",
+    "estimated_value": 485000.0,
+    "estimated_value_formatted": "$485,000",
+    "set_aside": "SBE Priority",
+    "deadline": "2026-09-18T15:00:00Z",
+    "status": "Open",
+    "coordinates": [
+      -80.3015,
+      26.0078
+    ],
+    "address": "10300 Pines Blvd, Pembroke Pines, FL 33026",
+    "city": "Pembroke Pines",
+    "county": "Broward",
+    "description": "Comprehensive silicone-based roof membrane recoating and replacement of 4 rooftop mechanical chiller units with hurricane tie-down reinforcements for City Center municipal complex.",
+    "contact_email": "procurement@pinesfl.gov",
+    "solicitation_url": "https://www.demandstar.com/app/agencies/florida/city-of-pembroke-pines/procurement-opportunities",
+    "evidence": {
+      "source_name": "City of Pembroke Pines Procurement / DemandStar",
+      "source_agency": "City of Pembroke Pines",
+      "source_url": "https://www.pinesfl.gov/procurement",
+      "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+      "confidence_score": 0.99,
+      "data_mode": "MODELED",
+      "freshness_seconds": 120
+    }
+  },
+  {
+    "id": "cnt-002",
+    "title": "Miami-Dade Water & Sewer South District Wastewater Plant Upgrade",
+    "solicitation_number": "MD-WASD-DB-2026-11",
+    "agency": "Miami-Dade County Water & Sewer Dept",
+    "jurisdiction": "Miami-Dade County",
+    "category": "Water & Wastewater",
+    "estimated_value": 3450000.0,
+    "estimated_value_formatted": "$3,450,000",
+    "set_aside": "CDBE Goal 18%",
+    "deadline": "2026-10-05T14:00:00Z",
+    "status": "Open",
+    "coordinates": [
+      -80.3541,
+      25.5684
+    ],
+    "address": "8950 SW 232nd St, Cutler Bay, FL 33190",
+    "city": "Cutler Bay",
+    "county": "Miami-Dade",
+    "description": "Design-Build rehabilitation of secondary clarifiers, grit chamber aeration blowers, and high-efficiency backup generators.",
+    "contact_email": "wasd-bids@miamidade.gov",
+    "solicitation_url": "https://www.miamidade.gov/global/service.page?Mkey=services-procurement",
+    "evidence": {
+      "source_name": "Miami-Dade County INFORMS Procurement Portal",
+      "source_agency": "Miami-Dade County",
+      "source_url": "https://www.miamidade.gov/global/service.page?Mkey=services-procurement",
+      "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+      "confidence_score": 0.98,
+      "data_mode": "MODELED",
+      "freshness_seconds": 180
+    }
+  },
+  {
+    "id": "cnt-003",
+    "title": "Fort Lauderdale Beach Boardwalk & Seawall Structural Hardening",
+    "solicitation_number": "ITB-FTL-2026-0419",
+    "agency": "City of Fort Lauderdale Public Works",
+    "jurisdiction": "City of Fort Lauderdale (Broward)",
+    "category": "Civil & Roadwork",
+    "estimated_value": 1820000.0,
+    "estimated_value_formatted": "$1,820,000",
+    "set_aside": "None",
+    "deadline": "2026-09-29T11:00:00Z",
+    "status": "Open",
+    "coordinates": [
+      -80.1042,
+      26.1263
+    ],
+    "address": "300 S Fort Lauderdale Beach Blvd, Fort Lauderdale, FL 33316",
+    "city": "Fort Lauderdale",
+    "county": "Broward",
+    "description": "Seawall elevation increase (+2.5 ft NAVD88), sheet-pile stabilization, and resilient permeable pavers along A1A corridor.",
+    "contact_email": "bids@fortlauderdale.gov",
+    "solicitation_url": "https://www.fortlauderdale.gov/departments/finance/procurement-services",
+    "evidence": {
+      "source_name": "City of Fort Lauderdale BidSync",
+      "source_agency": "City of Fort Lauderdale",
+      "source_url": "https://www.fortlauderdale.gov",
+      "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+      "confidence_score": 0.97,
+      "data_mode": "MODELED",
+      "freshness_seconds": 90
+    }
+  },
+  {
+    "id": "cnt-004",
+    "title": "Broward County Public Schools Emergency Electrical Switchgear Replacement",
+    "solicitation_number": "BCPS-ITB-26-880",
+    "agency": "School Board of Broward County",
+    "jurisdiction": "Broward County School District",
+    "category": "Electrical",
+    "estimated_value": 720000.0,
+    "estimated_value_formatted": "$720,000",
+    "set_aside": "S/M/WBE Mandatory",
+    "deadline": "2026-09-12T14:00:00Z",
+    "status": "Open",
+    "coordinates": [
+      -80.2475,
+      26.1432
+    ],
+    "address": "600 SE 3rd Ave, Fort Lauderdale, FL 33301",
+    "city": "Fort Lauderdale",
+    "county": "Broward",
+    "description": "Replacement of main 480V 2000A electrical service entrance switchboards, ATS panels, and surge suppressors across 3 regional high school campuses.",
+    "contact_email": "supplychain@browardschools.com",
+    "solicitation_url": "https://www.browardschools.com/procurement",
+    "evidence": {
+      "source_name": "Broward Schools Vendor Portal",
+      "source_agency": "School Board of Broward County",
+      "source_url": "https://www.browardschools.com",
+      "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+      "confidence_score": 0.99,
+      "data_mode": "MODELED",
+      "freshness_seconds": 60
+    }
+  },
+  {
+    "id": "cnt-005",
+    "title": "Homestead Air Reserve Base Aircraft Hangar Roofing & Thermal Insulation",
+    "solicitation_number": "W91278-26-R-0044",
+    "agency": "US Army Corps of Engineers / USAF",
+    "jurisdiction": "SAM.gov Federal",
+    "category": "Roofing",
+    "estimated_value": 2100000.0,
+    "estimated_value_formatted": "$2,100,000",
+    "set_aside": "Total Small Business Set-Aside",
+    "deadline": "2026-10-15T16:00:00Z",
+    "status": "Upcoming",
+    "coordinates": [
+      -80.3842,
+      25.4889
+    ],
+    "address": "29050 Coral Sea Blvd, Homestead ARB, FL 33039",
+    "city": "Homestead",
+    "county": "Miami-Dade",
+    "description": "Removal of existing standing seam metal roof system and installation of 175 mph wind-rated standing seam system with tapered polyiso insulation on Hangars 742 & 744.",
+    "contact_email": "contracts.cesam@usace.army.mil",
+    "solicitation_url": "https://sam.gov/opp/w9127826r0044/view",
+    "evidence": {
+      "source_name": "SAM.gov Federal Contracting Opportunities",
+      "source_agency": "USACE Mobile District / USAF",
+      "source_url": "https://sam.gov",
+      "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+      "confidence_score": 1.0,
+      "data_mode": "MODELED",
+      "freshness_seconds": 45
+    }
+  },
+  {
+    "id": "cnt-006",
+    "title": "Palm Beach County Convention Center Chiller Plant Retrofit",
+    "solicitation_number": "PBC-26-559-ENG",
+    "agency": "Palm Beach County Facilities Development",
+    "jurisdiction": "Palm Beach County",
+    "category": "HVAC / Mechanical",
+    "estimated_value": 1150000.0,
+    "estimated_value_formatted": "$1,150,000",
+    "set_aside": "None",
+    "deadline": "2026-09-24T15:00:00Z",
+    "status": "Open",
+    "coordinates": [
+      -80.0583,
+      26.7032
+    ],
+    "address": "650 Okeechobee Blvd, West Palm Beach, FL 33401",
+    "city": "West Palm Beach",
+    "county": "Palm Beach",
+    "description": "Variable frequency drive centrifugal chiller replacement (2x 500 Ton), cooling tower overhaul, and BACnet BMS controls integration.",
+    "contact_email": "pbcprocure@pbcgov.org",
+    "solicitation_url": "https://discover.pbcgov.org/purchasing/Pages/Bids.aspx",
+    "evidence": {
+      "source_name": "Palm Beach County Vendor Self Service",
+      "source_agency": "Palm Beach County Board of County Commissioners",
+      "source_url": "https://discover.pbcgov.org/purchasing",
+      "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+      "confidence_score": 0.98,
+      "data_mode": "MODELED",
+      "freshness_seconds": 150
+    }
+  },
+  {
+    "id": "cnt-007",
+    "title": "PortMiami Cruise Terminal G Passenger Canopy & Roof Waterproofing",
+    "solicitation_number": "MIA-PORT-2026-C09",
+    "agency": "PortMiami / Seaport Department",
+    "jurisdiction": "Miami-Dade County",
+    "category": "Roofing",
+    "estimated_value": 890000.0,
+    "estimated_value_formatted": "$890,000",
+    "set_aside": "SBE-Construction 15%",
+    "deadline": "2026-09-15T13:00:00Z",
+    "status": "Open",
+    "coordinates": [
+      -80.1742,
+      25.7761
+    ],
+    "address": "1015 N Cruise Blvd, Miami, FL 33132",
+    "city": "Miami",
+    "county": "Miami-Dade",
+    "description": "Waterproofing replacement, elastomeric protective coatings, flashing repairs, and skylight replacement for Terminal G luggage processing canopy.",
+    "contact_email": "portmiami-contracts@miamidade.gov",
+    "solicitation_url": "https://www.miamidade.gov/portmiami",
+    "evidence": {
+      "source_name": "PortMiami Seaport Contracts Division",
+      "source_agency": "Miami-Dade County Seaport Dept",
+      "source_url": "https://www.miamidade.gov/portmiami",
+      "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+      "confidence_score": 0.99,
+      "data_mode": "MODELED",
+      "freshness_seconds": 30
+    }
+  },
+  {
+    "id": "cnt-008",
+    "title": "City of Hollywood Beach CRA Underground Utility & Drainage Resiliency",
+    "solicitation_number": "HW-CRA-2026-018",
+    "agency": "City of Hollywood Community Redevelopment Agency",
+    "jurisdiction": "City of Hollywood (Broward)",
+    "category": "Civil & Roadwork",
+    "estimated_value": 2400000.0,
+    "estimated_value_formatted": "$2,400,000",
+    "set_aside": "None",
+    "deadline": "2026-10-10T15:00:00Z",
+    "status": "Open",
+    "coordinates": [
+      -80.1192,
+      26.0125
+    ],
+    "address": "330 N Federal Hwy, Hollywood, FL 33020",
+    "city": "Hollywood",
+    "county": "Broward",
+    "description": "Installation of 36-inch stormwater gravity mains, tidal check valves, and undergrounding of overhead FPL distribution lines.",
+    "contact_email": "craprocure@hollywoodfl.org",
+    "solicitation_url": "https://www.hollywoodfl.org/purchasing",
+    "evidence": {
+      "source_name": "City of Hollywood Procurement Services",
+      "source_agency": "City of Hollywood",
+      "source_url": "https://www.hollywoodfl.org",
+      "retrieval_timestamp": "2026-08-30T20:33:38.981933+00:00",
+      "confidence_score": 0.97,
+      "data_mode": "MODELED",
+      "freshness_seconds": 120
+    }
+  }
+]
